@@ -18,6 +18,11 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="puzzles/vendor/chess.js" defer></script>
+  <script src="puzzles/board.js" defer></script>
+  <script src="puzzles/cassiopeia.js" defer></script>
+  <script src="puzzles/eight-rooks.js" defer></script>
+  <script src="puzzles/index.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -39,6 +44,7 @@
         <a href="#publications">Publications</a>
         <a href="#talks">Talks</a>
         <a href="#cv">CV</a>
+        <a href="#puzzles">Puzzles</a>
       </nav>
     </div>
   </header>
@@ -49,7 +55,7 @@
         <h1 id="about-heading">Mateo Rodríguez Polo</h1>
         <p class="affiliation">ETH Zürich · Department of Mathematics</p>
         <div class="biography">
-          <p>Since September 2023, I have been a PhD candidate at the Department of Mathematics at ETH Zürich under the supervision of <a href="https://sites.google.com/site/possamaidylan/home" target="_blank" rel="noopener noreferrer">Prof. Dr. Dylan Possamaï</a> and <a href="https://www.ma.imperial.ac.uk/~jmuhleka/" target="_blank" rel="noopener noreferrer">Prof. Dr. Johannes Muhle-Karbe</a>.</p>
+          <p>Since September 2023, I have been a PhD candidate at the Department of Mathematics at ETH Zürich under the supervision of <a href="https://sites.google.com/site/possamaidylan/home" target="_blank" rel="noopener noreferrer">Prof. Dr. Dylan Possamaï</a> and <a href="https://www.jmuhlekarbe.com/" target="_blank" rel="noopener noreferrer">Prof. Dr. Johannes Muhle-Karbe</a>.</p>
           <p>Previously, I completed my master’s degree at ETH Zürich and my bachelor’s degree at the Autonomous University of Madrid.</p>
           <p>My research interests lie in stochastic analysis and mathematical finance. In particular, I am interested in (backward) stochastic differential equations, (time inconsistent) stochastic control, stochastic filtering, and market impact modelling.</p>
           <p>I have also completed internships in quantitative research at <a href="https://www.jumptrading.com/" target="_blank" rel="noopener noreferrer">Jump Trading</a> and quantitative trading at <a href="https://www.janestreet.com/" target="_blank" rel="noopener noreferrer">Jane Street</a>.</p>
@@ -103,6 +109,7 @@
       <div class="section-label"><span class="section-number" aria-hidden="true">03</span><h2 id="talks-heading">Talks</h2><p>Conferences &amp; seminars</p></div>
       <div class="section-content">
         <ol class="talks">
+          <li><time class="talk-date" datetime="2026-11-25">Nov 2026</time><div><a href="https://math.ethz.ch/imsf/courses/mf-seminar.html?s=hs26" target="_blank" rel="noopener noreferrer">Group 3 PhD Seminar, ETH Zürich</a><span class="talk-location">Zürich</span></div></li>
           <li><time class="talk-date" datetime="2026-09-22">Sept 2026</time><div><a href="https://orfe.princeton.edu/events/graduate-student-seminars" target="_blank" rel="noopener noreferrer">ORFE Student Seminar, Princeton University</a><span class="talk-location">Princeton</span></div></li>
           <li><time class="talk-date" datetime="2026-07">Jul 2026</time><div><a href="https://eventi.unibo.it/bachelier" target="_blank" rel="noopener noreferrer">13th World Congress of the Bachelier Finance Society</a><span class="talk-location">Bologna</span></div></li>
           <li><time class="talk-date" datetime="2026-06">Jun 2026</time><div><a href="https://math.ethz.ch/imsf/events/conferences-and-workshops/past-events/2026/3rd_ETH_HK_Imp_WS.html" target="_blank" rel="noopener noreferrer">ETH–Hong Kong–Imperial Mathematical Finance Workshop</a><span class="talk-location">Zürich</span></div></li>
@@ -137,6 +144,84 @@
       <div class="section-content cv-content">
         <p>For more information, see my CV.</p>
         <a class="document-link" href="Mateo_Rodriguez_Polo_CV.pdf" target="_blank" rel="noopener noreferrer">View curriculum vitae <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="puzzles" class="section-row" aria-labelledby="puzzles-heading">
+      <div class="section-label"><h2 id="puzzles-heading">Puzzles</h2></div>
+      <div class="section-content">
+        <p id="puzzle-keyboard" class="visually-hidden">Use the arrow keys to navigate the board. Press Enter or Space to select a square.</p>
+        <div class="puzzle-list">
+          <article id="cassiopeia" class="puzzle-card" aria-labelledby="cassiopeia-heading">
+            <header>
+              <h3 id="cassiopeia-heading">Cassiopeia</h3>
+              <p>White to move and mate in three. Select a piece, then its destination.</p>
+            </header>
+            <div class="puzzle-board" data-board role="group" aria-label="Cassiopeia board">
+              <span class="visually-hidden">White king on e4 with pawns on c7, d6, e7, f6, and g7. Black king on e6.</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 2 / 3" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 2 / 5" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 2 / 7" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 3 / 4" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-black" style="grid-area: 3 / 5" aria-hidden="true">♚</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 3 / 6" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 5 / 5" aria-hidden="true">♚</span>
+            </div>
+            <div class="puzzle-controls">
+              <p class="puzzle-fallback">Interactive play is unavailable.</p>
+              <p class="puzzle-status" data-status role="status">White to move.</p>
+              <div class="puzzle-promotion" data-promotion role="group" aria-label="Choose a promotion piece" hidden>
+                <span>Promote to</span>
+                <button type="button" data-promote="q">Queen</button>
+                <button type="button" data-promote="r">Rook</button>
+                <button type="button" data-promote="b">Bishop</button>
+                <button type="button" data-promote="n">Knight</button>
+              </div>
+              <div class="puzzle-actions"><button type="button" data-reset>Reset board</button></div>
+            </div>
+            <div class="puzzle-notes">
+              <details data-solution>
+                <summary>Solution</summary>
+                <p><strong>1. e8=B!</strong> If Black plays <strong>1…Kxd6</strong>, continue <strong>2. c8=R Ke6 3. Rc6#</strong>. Against <strong>1…Kxf6</strong>, mirror the finish with <strong>2. g8=R Ke6 3. Rg6#</strong>.</p>
+                <p>The bishop and rook both leave e6 open for Black’s king to return. Promoting to a queen on the second move would cause stalemate.</p>
+              </details>
+              <p class="puzzle-credit">Fritz Hofmann, <a href="https://www.dieschwalbe.de/download/preisberichte/WEB_sn.2015.wladimirow.pdf#page=7">Sonntagsblatt (1887)</a></p>
+            </div>
+          </article>
+
+          <article id="eight-rooks" class="puzzle-card" aria-labelledby="eight-rooks-heading" hidden>
+            <header>
+              <h3 id="eight-rooks-heading">Rooks and Empty Squares</h3>
+              <p>Place <var>n</var> rooks on an <var>n</var>×<var>n</var> board, one in each row and column. For any <var>n</var> ≥ 2, what is the largest <var>k</var> such that every arrangement leaves an empty, contiguous <var>k</var>×<var>k</var> square?</p>
+              <p><strong>Try <var>n</var> = 8.</strong> Select squares to place or remove rooks. Can you make every 3×3 square contain a rook?</p>
+            </header>
+            <div class="puzzle-board" data-board role="group" aria-label="Eight Rooks board">
+              <span class="visually-hidden">Empty eight-by-eight board.</span>
+            </div>
+            <div class="puzzle-controls">
+              <p class="puzzle-fallback">Interactive play is unavailable.</p>
+              <p class="puzzle-status" data-status role="status">0 of 8 rooks placed.</p>
+              <div class="puzzle-actions">
+                <button type="button" class="puzzle-primary" data-check>Check</button>
+                <button type="button" data-reset>Reset board</button>
+              </div>
+            </div>
+            <div class="puzzle-notes">
+              <details data-hint>
+                <summary>Hint</summary>
+                <p>Is this not a Sudoku?</p>
+              </details>
+              <details data-solution>
+                <summary>Solution</summary>
+                <p>The largest guaranteed side length is <strong><var>k</var> = ⌊√(<var>n</var> − 1)⌋</strong>. On the 8×8 board, <strong>a1, d2, g3, b4, e5, h6, c7, f8</strong> covers every 3×3 square.</p>
+                <p><strong>Why an empty <var>k</var>×<var>k</var> square is guaranteed.</strong> Choose <var>k</var> consecutive rows that include the rook in the first column. Since <var>k</var><sup>2</sup> ≤ <var>n</var> − 1, take <var>k</var><sup>2</sup> columns starting at column 2 and split this strip into <var>k</var> disjoint <var>k</var>×<var>k</var> squares. The rook in the first column is outside them, so at most <var>k</var> − 1 rooks occupy those squares. At least one is empty.</p>
+                <p><strong>Why a larger one is avoidable.</strong> Let <var>s</var> = <var>k</var> + 1. Start with an <var>s</var><sup>2</sup>×<var>s</var><sup>2</sup> board numbered from zero. Put the rook in row <var>as</var> + <var>b</var> in column <var>bs</var> + <var>a</var>, where 0 ≤ <var>a</var>, <var>b</var> &lt; <var>s</var>. In any <var>s</var> consecutive rows, each value of <var>b</var> occurs once. In order of increasing <var>b</var>, the corresponding values of <var>a</var> stay the same or decrease. So those rooks reach the first and last <var>s</var> columns, with gaps of at most <var>s</var> between them. Every <var>s</var>×<var>s</var> square therefore contains a rook.</p>
+                <p>Since <var>s</var><sup>2</sup> ≥ <var>n</var>, keep the first <var>n</var> rows and columns. Pair up the empty rows and columns and add a rook at each paired intersection. Every surviving <var>s</var>×<var>s</var> square still contains a rook, and the board again has exactly one rook per row and column.</p>
+              </details>
+              <p class="puzzle-credit">Adapted from <a href="https://www.imo-official.org/assets/documents/problems/2014/IMO2014SL.pdf#page=31">2014 IMO shortlist, C3</a></p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
