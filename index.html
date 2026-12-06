@@ -20,7 +20,7 @@
   <script src="script.js" defer></script>
   <script src="puzzles/vendor/chess.js" defer></script>
   <script src="puzzles/board.js" defer></script>
-  <script src="puzzles/cassiopeia.js" defer></script>
+  <script src="puzzles/mate.js" defer></script>
   <script src="puzzles/eight-rooks.js" defer></script>
   <script src="puzzles/index.js" defer></script>
   <script type="application/ld+json">
@@ -186,6 +186,36 @@
                 <p>The bishop and rook both leave e6 open for Black’s king to return. Promoting to a queen on the second move would cause stalemate.</p>
               </details>
               <p class="puzzle-credit">Fritz Hofmann, <a href="https://www.dieschwalbe.de/download/preisberichte/WEB_sn.2015.wladimirow.pdf#page=7">Sonntagsblatt (1887)</a></p>
+            </div>
+          </article>
+
+          <article id="sudimac" class="puzzle-card" aria-labelledby="sudimac-heading">
+            <header>
+              <h3 id="sudimac-heading">Sudimac</h3>
+              <p>White to move and mate in two. Select a piece, then its destination.</p>
+            </header>
+            <div class="puzzle-board" data-board role="group" aria-label="Sudimac board">
+              <span class="visually-hidden">White king on c4, queen on h1, rooks on g1 and g6, bishop on h2, and pawn on g2. Black king on e4.</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 3 / 7" aria-hidden="true">♜</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 5 / 3" aria-hidden="true">♚</span>
+              <span class="puzzle-piece piece-black" style="grid-area: 5 / 5" aria-hidden="true">♚</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 7 / 7" aria-hidden="true">♟&#65038;</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 7 / 8" aria-hidden="true">♝</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 8 / 7" aria-hidden="true">♜</span>
+              <span class="puzzle-piece piece-white" style="grid-area: 8 / 8" aria-hidden="true">♛</span>
+            </div>
+            <div class="puzzle-controls">
+              <p class="puzzle-fallback">Interactive play is unavailable.</p>
+              <p class="puzzle-status" data-status role="status">White to move.</p>
+              <div class="puzzle-actions"><button type="button" data-reset>Reset board</button></div>
+            </div>
+            <div class="puzzle-notes">
+              <details data-solution>
+                <summary>Solution</summary>
+                <p><strong>1. Ra1!</strong> If Black plays <strong>1…Kf5</strong>, continue <strong>2. Qb1#</strong>. Against <strong>1…Ke3</strong>, play <strong>2. Qe1#</strong>.</p>
+                <p>The rook clears the first rank so the queen can follow it along the same line to deliver mate.</p>
+              </details>
+              <p class="puzzle-credit">Dragan Sudimac, <a href="https://www.bstephen.me.uk/meson/pidsearch.pl?pid=12066">Mat (1974)</a></p>
             </div>
           </article>
 
